@@ -1,12 +1,26 @@
 #!/usr/bin/env python3
 """Entry generator for the make.fun bounty "The Perfect Iced Matcha Latte in Grams".
 
-The recipe is a layered iced matcha latte written entirely in grams:
-ceremonial-grade matcha is sifted and whisked with a small amount of
-70°C water into a glossy, clump-free concentrate, then floated over
-cold milk, sugar syrup, and ice so the drink layers green over white
-instead of turning a uniform pale green. The 1:10 matcha-to-water
-ratio keeps the flavor bold enough to stand up to 200g of milk.
+The recipe is a layered iced matcha latte written entirely in grams,
+built around four deliberate choices that keep it cafe-bold at home:
+
+1. Bold 1:10 ratio -- 5g of ceremonial matcha whisked into only 50g of
+   70°C water makes a thick, glossy concentrate rather than a thin tea.
+   That 1:10 matcha-to-water ratio is what lets the green layer stand
+   up to 200g of cold milk and 100g of melting ice without tasting
+   milky, washed-out, or pale by the last sip.
+2. Syrup dissolved in cold milk -- the 12g of sugar syrup is stirred
+   straight into the cold milk (never granulated sugar, which would
+   sink and stay gritty in a cold drink), so sweetness is evenly
+   distributed through the white layer before the matcha ever lands.
+3. Layered over a spoon -- the whisked matcha is poured slowly over
+   the back of a spoon held just above the milk, breaking the fall of
+   the stream so it floats as a clean green-over-white layer instead
+   of plunging in and turning the whole glass a uniform pale green.
+4. Anti-clump tip -- sifting the matcha first, then whisking in a fast
+   zigzag for 30 seconds, hydrates every particle before it can ball
+   up; the dense 1:10 paste plus the sift is what guarantees a smooth,
+   clump-free foam with no bitter green specks.
 
 Running this script validates the entry length (1-500 characters) and
 writes it to ``entry.txt`` inside the directory named by the
